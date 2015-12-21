@@ -6,3 +6,7 @@ The following data layers need to be updated:
 2. Stream Network in file based geodatabase (gdb)
 3. Arcpy script
 
+Current barrier shp: barriers1209.shp
+Current Stream Network: Update5_13/StreamHarmonization.gdb
+Current Arcpy: TraceOnFlyFull.py
+
